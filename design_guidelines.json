@@ -1,0 +1,110 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy) - Editorial Twist",
+  "typography": {
+    "heading_font": "Bricolage Grotesque",
+    "body_font": "Outfit",
+    "scale": {
+      "h1": "text-5xl sm:text-6xl md:text-7xl lg:text-[5rem] font-bold tracking-tighter leading-[1.1]",
+      "h2": "text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl sm:text-3xl font-medium tracking-tight",
+      "body_lg": "text-lg md:text-xl font-light leading-relaxed",
+      "body": "text-base font-normal leading-relaxed",
+      "overline": "text-xs md:text-sm uppercase tracking-[0.2em] font-medium"
+    }
+  },
+  "colors": {
+    "background": "#F2EFE9",
+    "surface": "#FFFFFF",
+    "surface_secondary": "#E8E4DB",
+    "primary": "#A83C22",
+    "primary_hover": "#8A2F19",
+    "secondary": "#1C3A2A",
+    "accent_ochre": "#E38833",
+    "text_main": "#1C1A18",
+    "text_muted": "#5C564E",
+    "border": "#D1CCC2"
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section_padding": "py-24 md:py-32",
+    "grid_strategy": "bento-grid",
+    "border_radius": "rounded-none md:rounded-xl"
+  },
+  "components": {
+    "nav": {
+      "instructions": "Sticky header with glassmorphism (backdrop-blur-xl bg-[#F2EFE9]/80). Border bottom 1px solid #D1CCC2. Must contain Logo text, main links, and a smaller WA CTA."
+    },
+    "hero": {
+      "layout": "asymmetric",
+      "instructions": "Avoid center-aligned cliché. Big bold 'Bricolage Grotesque' typography on the left. Use a subtle vintage texture background or noise overlay to remove digital flatness. The CTA is a massive WhatsApp button in Terracotta color. Include a raw, organic-shaped image or abstract graphic on the right."
+    },
+    "services": {
+      "layout": "bento-grid",
+      "instructions": "List of services (Company profile, Toko online, Landing page, SEO, Tour travel, Showroom, Cafe, Personal profile). Use an asymmetrical Bento grid (Tetris mode). Each card has a light border, slight grain texture, and bold numbering (e.g., 01, 02) to feel editorial."
+    },
+    "portfolio": {
+      "layout": "magazine-showcase",
+      "instructions": "Showcase 4 projects: Mobil Bekas, Tour Haji/Umroh, Cafe/Resto, Personal Profile. Use varying aspect ratios (e.g., one portrait, one landscape) for the images to create an editorial magazine spread feel. Include project titles and brief context."
+    },
+    "process": {
+      "layout": "horizontal-steps",
+      "instructions": "4 Steps: Diskusi -> Desain -> Develop -> Launch. Use connecting lines or arrows. Keep it typography-heavy with the Deep Jungle Green (#1C3A2A) as background for this specific section to create contrast. Text should be Warm Cream."
+    },
+    "why_us": {
+      "instructions": "Highlight local expertise in Papua. Use the ochre/terracotta colors. Add an image of the Papuan landscape or a professional portrait to establish local trust."
+    },
+    "testimonials": {
+      "instructions": "Large typographic quotes. Not tiny cards. Just huge text (text-3xl md:text-5xl) with the client's name below, similar to a magazine pull-quote."
+    },
+    "faq": {
+      "component": "Shadcn Accordion",
+      "instructions": "Use Shadcn Accordion but style it with custom borders (border-b only) and bold fonts. No background on the accordion items to keep it clean."
+    },
+    "footer": {
+      "instructions": "Massive 'MARI DISKUSIKAN PROYEK ANDA' heading. Giant WhatsApp CTA button. Dark Charcoal (#1C1A18) background with warm cream text. Include location: Abepura, Jayapura, Papua."
+    }
+  },
+  "images": {
+    "hero_texture": {
+      "url": "https://images.unsplash.com/photo-1772150842846-b02ec41010f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwdGV4dHVyZSUyMHBhcGVyfGVufDB8fHx8MTc3ODI5NjI2OHww&ixlib=rb-4.1.0&q=85",
+      "alt": "Vintage paper texture for background blending"
+    },
+    "papua_landscape": {
+      "url": "https://images.unsplash.com/photo-1700144068858-17d24f5c2abf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwyfHxwYXB1YSUyMGxhbmRzY2FwZSUyMG5hdHVyZXxlbnwwfHx8fDE3NzgyOTYyNjF8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Landscape reflecting Papua nature"
+    },
+    "portfolio_cafe": {
+      "url": "https://images.unsplash.com/photo-1703418075559-d97c3f74f923?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHw0fHxpbmRvbmVzaWElMjBjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc4Mjk2MjYxfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Cafe interior website portfolio"
+    },
+    "portfolio_travel": {
+      "url": "https://images.unsplash.com/photo-1770786106021-52580470e31e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxtZWNjYSUyMGthYWJhJTIwdHJhdmVsfGVufDB8fHx8MTc3ODI5NjI2MXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Mecca Kaaba Tour and Travel website portfolio"
+    },
+    "portfolio_car": {
+      "url": "https://images.unsplash.com/photo-1736426341937-656fc3363b8f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxjYXIlMjBzaG93cm9vbSUyMGludGVyaW9yfGVufDB8fHx8MTc3ODI5NjI2OHww&ixlib=rb-4.1.0&q=85",
+      "alt": "Car showroom website portfolio"
+    },
+    "portfolio_personal": {
+      "url": "https://images.unsplash.com/photo-1762522922011-117e732c6842?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMHN0dWRpb3xlbnwwfHx8fDE3NzgyOTYyNjF8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Personal profile website portfolio"
+    }
+  },
+  "icons_library": "lucide-react",
+  "motion_and_interactions": {
+    "hover_states": "Images slightly zoom in (scale-105) on hover with smooth transition. Buttons shift -translate-y-1 and increase shadow.",
+    "scroll_effects": "Use subtle fade-in-up (framer-motion) for text blocks. Let images load with a slight parallax effect if possible.",
+    "transitions": "transition-all duration-300 ease-out"
+  },
+  "instructions_to_main_agent": [
+    "Ensure all fonts are loaded from Google Fonts (Bricolage Grotesque and Outfit).",
+    "All CTAs strictly link to WhatsApp: https://wa.me/6282397121840?text=Halo%20Jayapura%20Web%20Studio...",
+    "Do NOT use typical tech-SaaS purple/blue gradients or generic layouts.",
+    "Embrace the Papuan earthy color palette (Terracotta, Ochre, Jungle Green, Warm Cream).",
+    "Use generous padding (py-24 or py-32) for sections to allow the editorial layout to breathe.",
+    "Add 'data-testid' to all buttons and interactive elements as requested.",
+    "Use pure HTML/Tailwind for the Hero and Portfolio sections to achieve an asymmetric, unconstrained layout. Only use Shadcn for the FAQ Accordion.",
+    "Keep it in Bahasa Indonesia as requested."
+  ]
+}
