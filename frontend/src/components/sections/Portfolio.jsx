@@ -34,7 +34,7 @@ const projects = [
         desc: "Katalog mobil bekas dengan halaman detail kendaraan, foto galeri, dan informasi kontak penjual yang langsung terhubung ke calon pembeli.",
         img: screenshot("https://showroomjayapura.netlify.app"),
         url: "https://showroomjayapura.netlify.app",
-        ratio: "aspect-[4/5]",
+        ratio: "aspect-[16/10]",
     },
     {
         idx: "02",
@@ -43,7 +43,7 @@ const projects = [
         desc: "Halaman paket perjalanan lengkap dengan jadwal keberangkatan, fasilitas, dan formulir pendaftaran yang mengarah langsung ke admin.",
         img: screenshot("https://tourdantravel.netlify.app"),
         url: "https://tourdantravel.netlify.app",
-        ratio: "aspect-[3/4]",
+        ratio: "aspect-[16/10]",
     },
     {
         idx: "03",
@@ -84,15 +84,15 @@ export const Portfolio = () => {
                     </p>
                 </div>
 
-                {/* Editorial magazine spread */}
-                <div className="grid grid-cols-12 gap-6 md:gap-10">
-                    <div className="col-span-12 md:col-span-5">
+                {/* Editorial spread — semua landscape penuh */}
+                <div className="grid grid-cols-12 gap-10 md:gap-14">
+                    <div className="col-span-12 md:col-span-10">
                         <ProjectCard p={projects[0]} />
                     </div>
-                    <div className="col-span-12 md:col-span-5 md:col-start-8 md:mt-24">
+                    <div className="col-span-12 md:col-span-10 md:col-start-3">
                         <ProjectCard p={projects[1]} />
                     </div>
-                    <div className="col-span-12 md:col-span-10 md:col-start-2 mt-6">
+                    <div className="col-span-12 md:col-span-10">
                         <ProjectCard p={projects[2]} />
                     </div>
                 </div>
