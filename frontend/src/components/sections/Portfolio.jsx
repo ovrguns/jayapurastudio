@@ -86,7 +86,7 @@ export const Portfolio = () => {
 
                 {/* Editorial spread — semua landscape penuh */}
                 <div className="grid grid-cols-12 gap-10 md:gap-14">
-                    <div className="col-span-12">
+                    <div className="col-span-12 md:col-span-10">
                         <ProjectCard p={projects[0]} />
                     </div>
                     <div className="col-span-12 md:col-span-10 md:col-start-3">
