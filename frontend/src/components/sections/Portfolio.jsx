@@ -9,67 +9,50 @@ import { ArrowUpRight } from "lucide-react";
  *   category  : label kategori kecil di atas (mis. "F&B · Cafe")
  *   title     : judul proyek yang ditampilkan
  *   desc      : deskripsi singkat 1–2 kalimat
- *   img       : URL gambar (boleh dari Unsplash, atau upload sendiri)
- *               → Untuk upload sendiri: taruh file di folder
- *                  /app/frontend/public/portfolio/  lalu pakai path
- *                  "/portfolio/nama-file.jpg"
- *   url       : link website klien anda yang asli, mis.
- *               "https://showroom-papua.com"
- *               (kalau dikosongkan / null, tombol arrow tidak muncul)
+ *   img       : URL gambar.
+ *               Tip cepat: pakai layanan screenshot otomatis WordPress
+ *                 https://s.wordpress.com/mshots/v1/<URL_TER-ENCODE>?w=1200
+ *               Atau upload file ke /app/frontend/public/portfolio/
+ *               lalu pakai path "/portfolio/nama-file.jpg"
+ *   url       : link website klien anda yang asli (mis.
+ *               "https://showroomjayapura.netlify.app")
  *   ratio     : aspek rasio gambar (Tailwind class)
  *               opsi: "aspect-[4/5]"  "aspect-[3/4]"  "aspect-[16/10]"
  *
- * Contoh proyek baru:
- *   {
- *     idx: "05",
- *     category: "Fashion · Toko Online",
- *     title: "Noken Boutique",
- *     desc: "Toko online tas etnik dengan checkout via WhatsApp.",
- *     img: "/portfolio/noken.jpg",
- *     url: "https://nokenboutique.com",
- *     ratio: "aspect-[4/5]",
- *   },
- *
- * Setelah anda edit, simpan file ini — website akan otomatis
- * merefresh tampilannya.
+ * Setelah anda edit, simpan file ini — website akan auto-refresh.
  * --------------------------------------------------------------
  */
+
+const screenshot = (url) =>
+    `https://s.wordpress.com/mshots/v1/${encodeURIComponent(url)}?w=1400&h=1000`;
+
 const projects = [
     {
         idx: "01",
-        category: "Otomotif · Admin Panel",
-        title: "Showroom Mobil Bekas Papua",
-        desc: "Katalog mobil dengan filter cerdas, halaman detail kendaraan, dan panel admin agar tim bisa update stok dalam hitungan detik tanpa perlu developer.",
-        img: "https://images.unsplash.com/photo-1736426341937-656fc3363b8f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxjYXIlMjBzaG93cm9vbSUyMGludGVyaW9yfGVufDB8fHx8MTc3ODI5NjI2OHww&ixlib=rb-4.1.0&q=85",
-        url: "", // ← isi link website klien anda di sini
+        category: "Otomotif · Showroom",
+        title: "Showroom Jayapura",
+        desc: "Katalog mobil bekas dengan halaman detail kendaraan, foto galeri, dan informasi kontak penjual yang langsung terhubung ke calon pembeli.",
+        img: screenshot("https://showroomjayapura.netlify.app"),
+        url: "https://showroomjayapura.netlify.app",
         ratio: "aspect-[4/5]",
     },
     {
         idx: "02",
         category: "Tour & Travel · Haji Umroh",
-        title: "Mitra Travel — Paket Umroh",
-        desc: "Halaman paket dengan tanggal keberangkatan, fasilitas, formulir pendaftaran jamaah, lengkap dengan WA otomatis ke admin.",
-        img: "https://images.unsplash.com/photo-1770786106021-52580470e31e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxtZWNjYSUyMGthYWJhJTIwdHJhdmVsfGVufDB8fHx8MTc3ODI5NjI2MXww&ixlib=rb-4.1.0&q=85",
-        url: "",
+        title: "Tour dan Travel",
+        desc: "Halaman paket perjalanan lengkap dengan jadwal keberangkatan, fasilitas, dan formulir pendaftaran yang mengarah langsung ke admin.",
+        img: screenshot("https://tourdantravel.netlify.app"),
+        url: "https://tourdantravel.netlify.app",
         ratio: "aspect-[3/4]",
     },
     {
         idx: "03",
         category: "F&B · Cafe & Resto",
-        title: "Brewhouse Abepura",
-        desc: "Menu digital dengan foto produk yang menggugah, jam buka, peta lokasi, dan integrasi reservasi via WhatsApp.",
-        img: "https://images.unsplash.com/photo-1703418075559-d97c3f74f923?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHw0fHxpbmRvbmVzaWElMjBjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc4Mjk2MjYxfDA&ixlib=rb-4.1.0&q=85",
-        url: "",
+        title: "Cafe Kamu",
+        desc: "Menu digital dengan visual menggugah, jam operasional, lokasi, dan integrasi reservasi via WhatsApp untuk pelanggan setia.",
+        img: screenshot("https://cafekamu.netlify.app"),
+        url: "https://cafekamu.netlify.app",
         ratio: "aspect-[16/10]",
-    },
-    {
-        idx: "04",
-        category: "Personal Branding",
-        title: "Profil Profesional",
-        desc: "Halaman bio elegan untuk dosen, konsultan, dan praktisi — fokus ke kredibilitas, portofolio, dan kontak langsung.",
-        img: "https://images.unsplash.com/photo-1762522922011-117e732c6842?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMHN0dWRpb3xlbnwwfHx8fDE3NzgyOTYyNjF8MA&ixlib=rb-4.1.0&q=85",
-        url: "",
-        ratio: "aspect-[3/4]",
     },
 ];
 
@@ -96,9 +79,8 @@ export const Portfolio = () => {
                         </h2>
                     </div>
                     <p className="text-jws-muted max-w-sm">
-                        Empat sektor yang sering dikerjakan — dari otomotif,
-                        travel religi, F&B, sampai personal branding. Klik kartu
-                        untuk melihat website-nya.
+                        Tiga proyek dari sektor berbeda — klik kartu untuk
+                        membuka website-nya di tab baru.
                     </p>
                 </div>
 
@@ -110,11 +92,8 @@ export const Portfolio = () => {
                     <div className="col-span-12 md:col-span-5 md:col-start-8 md:mt-24">
                         <ProjectCard p={projects[1]} />
                     </div>
-                    <div className="col-span-12 md:col-span-9 md:col-start-2 mt-6">
+                    <div className="col-span-12 md:col-span-10 md:col-start-2 mt-6">
                         <ProjectCard p={projects[2]} />
-                    </div>
-                    <div className="col-span-12 md:col-span-4 md:col-start-3 mt-6">
-                        <ProjectCard p={projects[3]} />
                     </div>
                 </div>
             </div>
@@ -146,6 +125,7 @@ const ProjectCard = ({ p }) => {
                 <img
                     src={p.img}
                     alt={p.title}
+                    loading="lazy"
                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1200ms] group-hover:scale-[1.06]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-jws-text/40 via-transparent to-transparent" />
