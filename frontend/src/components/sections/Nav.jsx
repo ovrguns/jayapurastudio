@@ -31,9 +31,14 @@ export const Nav = () => {
                 <a
                     href="#top"
                     data-testid="logo-home"
-                    className="flex items-center gap-2 group"
+                    className="flex items-center gap-3 group"
                 >
-                    <span className="inline-block h-2.5 w-2.5 rounded-full bg-jws-primary group-hover:scale-125 transition-transform" />
+                    <span className="relative inline-grid place-items-center h-10 w-10 rounded-xl bg-jws-primary text-jws-bg overflow-hidden shadow-[0_6px_18px_-8px_rgba(168,60,34,0.6)] group-hover:rotate-[-6deg] transition-transform duration-500">
+                        <span className="absolute -bottom-1 -right-1 h-4 w-4 rounded-full bg-jws-ochre" />
+                        <span className="relative font-display font-bold text-lg leading-none translate-y-[1px]">
+                            J
+                        </span>
+                    </span>
                     <span className="font-display text-xl tracking-tight">
                         Jayapura
                         <span className="text-jws-primary">.</span>
