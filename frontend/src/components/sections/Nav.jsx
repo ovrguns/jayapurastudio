@@ -33,13 +33,11 @@ export const Nav = () => {
                     data-testid="logo-home"
                     className="flex items-center gap-3 group"
                 >
-                    <span className="relative inline-grid place-items-center h-11 w-11 rounded-xl bg-jws-text overflow-hidden shadow-[0_6px_18px_-8px_rgba(28,26,24,0.5)] group-hover:rotate-[-6deg] transition-transform duration-500">
-                        <img
-                            src="/brand/logo.jpg"
-                            alt="Jayapura Web Studio"
-                            className="h-full w-full object-cover"
-                        />
-                    </span>
+                    <img
+                        src="/brand/logo.png"
+                        alt="Jayapura Web Studio"
+                        className="h-11 w-11 object-contain group-hover:rotate-[-8deg] transition-transform duration-500 drop-shadow-[0_2px_6px_rgba(28,58,42,0.25)]"
+                    />
                     <span className="font-display text-xl tracking-tight">
                         Jayapura
                         <span className="text-jws-primary">.</span>
