@@ -32,9 +32,9 @@ const projects = [
         category: "Otomotif · Showroom",
         title: "Showroom Jayapura",
         desc: "Katalog mobil bekas dengan halaman detail kendaraan, foto galeri, dan informasi kontak penjual yang langsung terhubung ke calon pembeli.",
-        img: screenshot("https://showroomjayapura.netlify.app"),
+        img: `https://s.wordpress.com/mshots/v1/${encodeURIComponent("https://showroomjayapura.netlify.app")}?w=1600&h=1100`,
         url: "https://showroomjayapura.netlify.app",
-        ratio: "aspect-[16/10]",
+        ratio: "aspect-[16/11]",
     },
     {
         idx: "02",
@@ -86,7 +86,7 @@ export const Portfolio = () => {
 
                 {/* Editorial spread — semua landscape penuh */}
                 <div className="grid grid-cols-12 gap-10 md:gap-14">
-                    <div className="col-span-12 md:col-span-10">
+                    <div className="col-span-12">
                         <ProjectCard p={projects[0]} />
                     </div>
                     <div className="col-span-12 md:col-span-10 md:col-start-3">
